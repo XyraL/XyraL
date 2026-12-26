@@ -44,8 +44,8 @@ building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/XyraL/XS-BO2-Zombies-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-bo2-zombies.svg" width="100%" alt="Black Ops II Zombies mod menu for PS5" /></a></td>
-<td width="50%"><a href="https://github.com/XyraL/XS-BO2-Multiplayer-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-bo2-multiplayer.svg" width="100%" alt="Black Ops II Multiplayer mod menu for PS5" /></a></td>
+<td width="50%"><a href="https://github.com/XyraL/XS-BO2-Zombies-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-bo2-zombies.jpg" width="100%" alt="Black Ops II Zombies mod menu for PS5" /></a></td>
+<td width="50%"><a href="https://github.com/XyraL/XS-BO2-Multiplayer-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-bo2-multiplayer.jpg" width="100%" alt="Black Ops II Multiplayer mod menu for PS5" /></a></td>
 </tr>
 <tr>
 <td valign="top">
@@ -107,7 +107,7 @@ Original menu by **JiggyMods**.
 </tr>
 </table>
 
-<p align="center"><sub>Tested on firmware 14.40 with BO2 PPSA34502 v01.010.000. For your own jailbroken console, offline and private matches only.</sub></p>
+<p align="center"><sub>Tested on firmware 14.40 with BO2 PPSA34502 v01.010.000. For your own jailbroken console, offline and private matches only.<br>Unofficial fan project. Black Ops II artwork and logos belong to Activision.</sub></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/divider.svg" width="80%" /></p>
 
