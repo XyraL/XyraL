@@ -3,17 +3,17 @@
       ╚══════════════════════════════════════════════════════════════╝ -->
 
 <p align="center">
-  <img alt="XYRALSCRIPTS" src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/banner.svg" width="100%" />
+  <img alt="XyraLScripts: PS5 mod menus and FiveM scripts" src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/banner.svg" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=00F5D4&center=true&vCenter=true&width=720&lines=FiveM+script+developer;QBox+%2F+QBCore+%C2%B7+Lua+%C2%B7+NUI;police+tools%2C+gangs%2C+jobs+%26+custom+UI;currently+building+XyraLScripts" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=00F5D4&center=true&vCenter=true&width=720&lines=PS5+mod+menus+%26+homebrew;bringing+older+mods+to+current+PS5+firmware;FiveM+scripts+for+QBox+%2F+QBCore;one+.elf+file%2C+one+click%2C+menu+open" alt="typing" />
 </p>
 
 <p align="center">
   <a href="https://xyralscripts.dev"><img src="https://img.shields.io/badge/xyralscripts.dev-05070D?style=for-the-badge&logo=firefoxbrowser&logoColor=00F5D4&labelColor=05070D" /></a>
-  <a href="https://github.com/XyraL"><img src="https://img.shields.io/badge/GitHub-XyraL-05070D?style=for-the-badge&logo=github&logoColor=00F5D4&labelColor=05070D" /></a>
-  <img src="https://img.shields.io/badge/Discord-XyraL-05070D?style=for-the-badge&logo=discord&logoColor=7C3AED&labelColor=05070D" />
+  <a href="#ps5"><img src="https://img.shields.io/badge/PS5-mod%20menus-05070D?style=for-the-badge&logo=playstation&logoColor=5B8CFF&labelColor=05070D" /></a>
+  <a href="https://discord.gg/XRURAw4TM2"><img src="https://img.shields.io/badge/Discord-join-05070D?style=for-the-badge&logo=discord&logoColor=7C3AED&labelColor=05070D" /></a>
   <img src="https://komarev.com/ghpvc/?username=XyraL&style=for-the-badge&color=FF2A6D&label=VISITS" />
 </p>
 
@@ -23,23 +23,95 @@
 
 ```ruby
 identity  = "Alex // XyraL"
-role      = "FiveM script developer"
+role      = ["PS5 mod menu developer", "FiveM script developer"]
+console   = "PS5 // firmware 14.40"
+stack     = ["GSC", "C", "Lua", "JS/NUI", "SQL"]
 studying  = "Cybersecurity  (Network+ / Security+)"
-stack     = ["Lua", "JS/NUI", "SQL", "QBox", "QBCore"]
-building  = "XyraLScripts — free QBox / QBCore resources"
-site      = "xyralscripts.dev"
+building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 ```
 
-> Everything lives at **[xyralscripts.dev](https://xyralscripts.dev)** — docs, screenshots and
-> playable demos of every UI, all free.
+> I started out in FiveM, building police, gang and job systems for roleplay servers.
+> Now I'm bringing the same work to the **PS5 jailbreak scene**: taking older mods and menus
+> and getting them running on current PS5 firmware and game versions.
 >
-> I'm a FiveM developer building QBox and QBCore resources for roleplay servers.
-> I work mainly on police, gang, and job systems, with a focus on performance and
-> well-built UI. Everything I make is released publicly as **XyraLScripts**.
+> Everything is free and released as **XyraLScripts**.
 
 <p align="center"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/divider.svg" width="80%" /></p>
 
-## `0x02` &nbsp;&#9608;&#9608;&#9608;&nbsp; THE SITE &nbsp;<sub>`// xyralscripts.dev`</sub>
+<a name="ps5"></a>
+
+## `0x02` &nbsp;&#9608;&#9608;&#9608;&nbsp; PS5 LAB &nbsp;<sub>`// jailbreak releases`</sub>
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/XyraL/XS-BO2-Zombies-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-bo2-zombies.svg" width="100%" alt="Black Ops II Zombies mod menu for PS5" /></a></td>
+<td width="50%"><a href="https://github.com/XyraL/XS-BO2-Multiplayer-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-bo2-multiplayer.svg" width="100%" alt="Black Ops II Multiplayer mod menu for PS5" /></a></td>
+</tr>
+<tr>
+<td valign="top">
+
+### [`XS-BO2-Zombies-PS5`](https://github.com/XyraL/XS-BO2-Zombies-PS5) 🧟
+```diff
++ Hells Vengeance v2 on native PS5 BO2
++ one .elf file, sent from your PC
++ checks your game version first
+```
+Original menu by **AlexibuscusGaming**.
+
+![GSC](https://img.shields.io/badge/-GSC-05070D?logo=playstation&logoColor=FF7A3D)
+![C](https://img.shields.io/badge/-C-05070D?logo=c&logoColor=00F5D4)
+![Release](https://img.shields.io/github/v/release/XyraL/XS-BO2-Zombies-PS5?include_prereleases&label=release&labelColor=05070D&color=FF7A3D)
+
+</td>
+<td valign="top">
+
+### [`XS-BO2-Multiplayer-PS5`](https://github.com/XyraL/XS-BO2-Multiplayer-PS5) 🎯
+```diff
++ Jiggy Menu v4.5 on native PS5 BO2
++ one .elf file, sent from your PC
++ options that harm others are removed
+```
+Original menu by **JiggyMods**.
+
+![GSC](https://img.shields.io/badge/-GSC-05070D?logo=playstation&logoColor=4FD8FF)
+![C](https://img.shields.io/badge/-C-05070D?logo=c&logoColor=00F5D4)
+![Release](https://img.shields.io/github/v/release/XyraL/XS-BO2-Multiplayer-PS5?include_prereleases&label=release&labelColor=05070D&color=4FD8FF)
+
+</td>
+</tr>
+</table>
+
+<table align="center">
+<tr>
+<td align="center" width="33%">
+
+`> 1. download`
+**grab the .elf**
+`from the repo's releases`
+
+</td>
+<td align="center" width="33%">
+
+`> 2. connect`
+**open NetCat GUI**
+`your PS5's IP, port 9021`
+
+</td>
+<td align="center" width="33%">
+
+`> 3. inject`
+**drop it in, inject payload**
+`then follow the repo's steps`
+
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>Tested on firmware 14.40 with BO2 PPSA34502 v01.010.000. For your own jailbroken console, offline and private matches only.</sub></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/divider.svg" width="80%" /></p>
+
+## `0x03` &nbsp;&#9608;&#9608;&#9608;&nbsp; THE SITE &nbsp;<sub>`// xyralscripts.dev`</sub>
 
 <p align="center">
   <a href="https://xyralscripts.dev"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/site-card.png" width="88%" alt="xyralscripts.dev — free FiveM scripts for Qbox and QBCore" /></a>
@@ -78,7 +150,7 @@ site      = "xyralscripts.dev"
 
 <p align="center"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/divider.svg" width="80%" /></p>
 
-## `0x03` &nbsp;&#9608;&#9608;&#9608;&nbsp; ARSENAL &nbsp;<sub>`// live repositories`</sub>
+## `0x04` &nbsp;&#9608;&#9608;&#9608;&nbsp; FIVEM ARSENAL &nbsp;<sub>`// live repositories`</sub>
 
 <table>
 <tr>
@@ -229,7 +301,7 @@ site      = "xyralscripts.dev"
 </td>
 <td width="50%" valign="top">
 
-### [`XS-Paintball`](https://github.com/XyraL/XS-Paintball) 🎯
+### [`XS-Arena`](https://github.com/XyraL/XS-Arena) 🎯
 **Eight modes, wagers, in-game map builder.**
 ```diff
 + TDM, FFA, CTF, Domination, Kill Confirmed, Gun Game + 2
@@ -240,7 +312,7 @@ site      = "xyralscripts.dev"
 ![Lua](https://img.shields.io/badge/-Lua-05070D?logo=lua&logoColor=00F5D4)
 ![NUI](https://img.shields.io/badge/-NUI-05070D?logo=javascript&logoColor=FF2A6D)
 ![Beta](https://img.shields.io/badge/-beta-05070D?logo=testcafe&logoColor=FF2A6D)
-[![Docs](https://img.shields.io/badge/-docs%20%26%20download-05070D?logo=firefoxbrowser&logoColor=00F5D4)](https://xyralscripts.dev/xs-paintball)
+[![Docs](https://img.shields.io/badge/-docs%20%26%20download-05070D?logo=firefoxbrowser&logoColor=00F5D4)](https://xyralscripts.dev/xs-arena)
 
 </td>
 </tr>
@@ -260,12 +332,22 @@ site      = "xyralscripts.dev"
 [![Docs](https://img.shields.io/badge/-docs%20%26%20download-05070D?logo=firefoxbrowser&logoColor=00F5D4)](https://xyralscripts.dev/xs-multicharacter)
 
 </td>
+<td width="50%" valign="top">
+
+### `+ 12 more` 🧩
+**All free, all on GitHub.**
+
+[`XS-Medical`](https://github.com/XyraL/XS-Medical) [`XS-Housing`](https://github.com/XyraL/XS-Housing) [`XS-PoliceSystem`](https://github.com/XyraL/XS-PoliceSystem) [`XS-RestaurantSystem`](https://github.com/XyraL/XS-RestaurantSystem) [`XS-Racing`](https://github.com/XyraL/XS-Racing) [`XS-Boosting`](https://github.com/XyraL/XS-Boosting) [`XS-Garages`](https://github.com/XyraL/XS-Garages) [`XS-Dealerships`](https://github.com/XyraL/XS-Dealerships) [`XS-Mechanic`](https://github.com/XyraL/XS-Mechanic) [`XS-DoorLock`](https://github.com/XyraL/XS-DoorLock) [`XS-TaxiJob`](https://github.com/XyraL/XS-TaxiJob) [`XS-LoadingScreen`](https://github.com/XyraL/XS-LoadingScreen)
+
+[![All repos](https://img.shields.io/badge/-every%20repository-05070D?logo=github&logoColor=00F5D4)](https://github.com/XyraL?tab=repositories)
+
+</td>
 </tr>
 </table>
 
 <p align="center"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/divider.svg" width="80%" /></p>
 
-## `0x04` &nbsp;&#9608;&#9608;&#9608;&nbsp; PIPELINE &nbsp;<sub>`// decrypting — in development`</sub>
+## `0x05` &nbsp;&#9608;&#9608;&#9608;&nbsp; PIPELINE &nbsp;<sub>`// decrypting — in development`</sub>
 
 ```yaml
 XS-Drugs:      [ ▓▓▓▓░░░░░░ ]  standalone weed empire · supply chain · territory
@@ -273,12 +355,15 @@ XS-Drugs:      [ ▓▓▓▓░░░░░░ ]  standalone weed empire · sup
 
 <p align="center"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/divider.svg" width="80%" /></p>
 
-## `0x05` &nbsp;&#9608;&#9608;&#9608;&nbsp; TOOLCHAIN
+## `0x06` &nbsp;&#9608;&#9608;&#9608;&nbsp; TOOLCHAIN
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=lua,js,html,css,sql,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,lua,js,html,css,python,linux,git,github,vscode&theme=dark" />
 </p>
 <p align="center">
+  <img src="https://img.shields.io/badge/PS5-5B8CFF?style=for-the-badge&logo=playstation&logoColor=white" />
+  <img src="https://img.shields.io/badge/GSC-05070D?style=for-the-badge&logo=activision&logoColor=FF7A3D" />
+  <img src="https://img.shields.io/badge/PS5__payload__sdk-05070D?style=for-the-badge&logo=llvm&logoColor=5B8CFF" />
   <img src="https://img.shields.io/badge/FiveM-FF2A6D?style=for-the-badge&logo=rockstar-games&logoColor=white" />
   <img src="https://img.shields.io/badge/QBox-05070D?style=for-the-badge&logo=lua&logoColor=00F5D4" />
   <img src="https://img.shields.io/badge/QBCore-05070D?style=for-the-badge&logo=lua&logoColor=00F5D4" />
@@ -287,7 +372,7 @@ XS-Drugs:      [ ▓▓▓▓░░░░░░ ]  standalone weed empire · sup
 
 <p align="center"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/divider.svg" width="80%" /></p>
 
-## `0x06` &nbsp;&#9608;&#9608;&#9608;&nbsp; TELEMETRY
+## `0x07` &nbsp;&#9608;&#9608;&#9608;&nbsp; TELEMETRY
 
 <p align="center">
   <img alt="telemetry" src="https://raw.githubusercontent.com/XyraL/XyraL/main/telemetry.svg" width="100%" />
@@ -299,13 +384,13 @@ XS-Drugs:      [ ▓▓▓▓░░░░░░ ]  standalone weed empire · sup
 
 <p align="center"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/divider.svg" width="80%" /></p>
 
-## `0x07` &nbsp;&#9608;&#9608;&#9608;&nbsp; SIGNAL
+## `0x08` &nbsp;&#9608;&#9608;&#9608;&nbsp; SIGNAL
 
 <table align="center">
 <tr>
 <td align="center">
 
-`> scripts`
+`> fivem scripts`
 [**xyralscripts.dev**](https://xyralscripts.dev)
 `docs · demos · downloads`
 
@@ -313,15 +398,15 @@ XS-Drugs:      [ ▓▓▓▓░░░░░░ ]  standalone weed empire · sup
 <td align="center">
 
 `> connect`
-**Discord**
-`XyraL`
+[**Discord**](https://discord.gg/XRURAw4TM2)
+`help · releases`
 
 </td>
 <td align="center">
 
-`> source`
-[**GitHub**](https://github.com/XyraL)
-`@XyraL`
+`> ps5 menus`
+[**PS5 Lab**](#ps5)
+`zombies · multiplayer`
 
 </td>
 <td align="center">

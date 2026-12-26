@@ -1,135 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace">
-  <defs>
-    <!-- Neon sweep gradient (cyan <-> magenta) -->
-    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00F5D4">
-        <animate attributeName="stop-color" values="#00F5D4;#FF2A6D;#00F5D4" dur="7s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#7C3AED">
-        <animate attributeName="stop-color" values="#7C3AED;#00F5D4;#7C3AED" dur="7s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#FF2A6D">
-        <animate attributeName="stop-color" values="#FF2A6D;#7C3AED;#FF2A6D" dur="7s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-
-    <linearGradient id="barfill" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00F5D4"/>
-      <stop offset="100%" stop-color="#FF2A6D"/>
-    </linearGradient>
-
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.6" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <pattern id="scan" width="6" height="6" patternUnits="userSpaceOnUse">
-      <rect width="6" height="1.4" fill="#FFFFFF" opacity="0.06"/>
-    </pattern>
-
-    <clipPath id="slice"><rect x="0" y="118" width="1200" height="52"/></clipPath>
-
-    <!-- Fade mask so matrix rain dissolves at edges -->
-    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#000" stop-opacity="0"/>
-      <stop offset="18%" stop-color="#000" stop-opacity="1"/>
-      <stop offset="82%" stop-color="#000" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
-    </linearGradient>
-    <mask id="rainmask"><rect width="1200" height="300" fill="url(#fade)"/></mask>
-
-    <!-- One reusable rain column: 34 glyphs = 17 repeated, so -306px scroll loops seamlessly -->
-    <g id="col" font-size="15" fill="#00F5D4">
-      <text x="0" y="0">
-        <tspan x="0" dy="0">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">F</tspan><tspan x="0" dy="18">A</tspan>
-        <tspan x="0" dy="18">C</tspan><tspan x="0" dy="18">7</tspan><tspan x="0" dy="18">#</tspan><tspan x="0" dy="18">3</tspan>
-        <tspan x="0" dy="18">E</tspan><tspan x="0" dy="18">9</tspan><tspan x="0" dy="18">x</tspan><tspan x="0" dy="18">B</tspan>
-        <tspan x="0" dy="18">5</tspan><tspan x="0" dy="18">/</tspan><tspan x="0" dy="18">8</tspan><tspan x="0" dy="18">D</tspan>
-        <tspan x="0" dy="18">2</tspan>
-        <tspan x="0" dy="18">0</tspan><tspan x="0" dy="18">1</tspan><tspan x="0" dy="18">F</tspan><tspan x="0" dy="18">A</tspan>
-        <tspan x="0" dy="18">C</tspan><tspan x="0" dy="18">7</tspan><tspan x="0" dy="18">#</tspan><tspan x="0" dy="18">3</tspan>
-        <tspan x="0" dy="18">E</tspan><tspan x="0" dy="18">9</tspan><tspan x="0" dy="18">x</tspan><tspan x="0" dy="18">B</tspan>
-        <tspan x="0" dy="18">5</tspan><tspan x="0" dy="18">/</tspan><tspan x="0" dy="18">8</tspan><tspan x="0" dy="18">D</tspan>
-        <tspan x="0" dy="18">2</tspan>
-      </text>
-    </g>
-  </defs>
-
-  <!-- Background -->
-  <rect width="1200" height="300" fill="#05070D"/>
-
-  <!-- Grid -->
-  <g opacity="0.12">
-    <path d="M0 50 H1200 M0 100 H1200 M0 150 H1200 M0 200 H1200 M0 250 H1200" stroke="#00F5D4" stroke-width="1"/>
-    <path d="M100 0 V300 M200 0 V300 M300 0 V300 M400 0 V300 M500 0 V300 M600 0 V300 M700 0 V300 M800 0 V300 M900 0 V300 M1000 0 V300 M1100 0 V300" stroke="#FF2A6D" stroke-width="1"/>
-  </g>
-
-  <!-- Matrix rain -->
-  <g mask="url(#rainmask)" opacity="0.55">
-    <g transform="translate(60,-40)"  opacity="0.6"><use href="#col"><animateTransform attributeName="transform" type="translate" values="0,0;0,-306" dur="5.5s" repeatCount="indefinite"/></use></g>
-    <g transform="translate(150,-40)" opacity="0.4"><use href="#col"><animateTransform attributeName="transform" type="translate" values="0,-120;0,-426" dur="7.5s" repeatCount="indefinite"/></use></g>
-    <g transform="translate(250,-40)" opacity="0.55"><use href="#col"><animateTransform attributeName="transform" type="translate" values="0,-60;0,-366" dur="6.2s" repeatCount="indefinite"/></use></g>
-    <g transform="translate(360,-40)" opacity="0.35"><use href="#col"><animateTransform attributeName="transform" type="translate" values="0,-200;0,-506" dur="8.4s" repeatCount="indefinite"/></use></g>
-    <g transform="translate(900,-40)" opacity="0.5"><use href="#col"><animateTransform attributeName="transform" type="translate" values="0,-30;0,-336" dur="6.8s" repeatCount="indefinite"/></use></g>
-    <g transform="translate(1000,-40)" opacity="0.4"><use href="#col"><animateTransform attributeName="transform" type="translate" values="0,-160;0,-466" dur="5.9s" repeatCount="indefinite"/></use></g>
-    <g transform="translate(1090,-40)" opacity="0.55"><use href="#col"><animateTransform attributeName="transform" type="translate" values="0,-90;0,-396" dur="7.1s" repeatCount="indefinite"/></use></g>
-  </g>
-
-  <!-- Neon frame -->
-  <rect x="20" y="20" width="1160" height="260" rx="16" fill="none" stroke="url(#neon)" stroke-width="2.2" filter="url(#glow)" opacity="0.9"/>
-  <rect x="20" y="20" width="1160" height="260" rx="16" fill="url(#scan)"/>
-
-  <!-- Moving sweep -->
-  <rect x="-300" y="20" width="300" height="260" opacity="0.5">
-    <animate attributeName="x" values="-300;1200" dur="4s" repeatCount="indefinite"/>
-    <animate attributeName="fill" values="#00F5D4;#FF2A6D;#00F5D4" dur="4s" repeatCount="indefinite"/>
-  </rect>
-
-  <!-- Prompt line -->
-  <text x="60" y="78" font-size="15" fill="#5A6B85">root@xyral:~$ <tspan fill="#00F5D4">xyral</tspan> --decrypt profile.id</text>
-
-  <!-- Glitch title: magenta + cyan ghosts under white, with RGB-split animation -->
-  <g filter="url(#glow)">
-    <text x="58" y="160" font-size="70" font-weight="700" fill="#FF2A6D" opacity="0.85">XYRALSCRIPTS
-      <animate attributeName="x" values="58;54;61;58" dur="2.4s" repeatCount="indefinite"/>
-    </text>
-    <text x="62" y="160" font-size="70" font-weight="700" fill="#00F5D4" opacity="0.85">XYRALSCRIPTS
-      <animate attributeName="x" values="62;66;59;62" dur="2.4s" repeatCount="indefinite"/>
-    </text>
-    <text x="60" y="160" font-size="70" font-weight="700" fill="#EAF2FF">XYRALSCRIPTS</text>
-  </g>
-
-  <!-- Glitch slice: a clipped band that jerks sideways -->
-  <g clip-path="url(#slice)">
-    <text x="60" y="160" font-size="70" font-weight="700" fill="#00F5D4" opacity="0.9">XYRALSCRIPTS
-      <animate attributeName="x" values="60;60;60;92;60;60;36;60;60" keyTimes="0;0.3;0.32;0.35;0.4;0.7;0.72;0.75;1" dur="3.7s" repeatCount="indefinite"/>
-    </text>
-  </g>
-
-  <!-- Subtitle -->
-  <text x="62" y="196" font-size="17" fill="#9AA7BD">FiveM Systems Architect<tspan fill="#FF2A6D"> // </tspan>Cybersecurity Student<tspan fill="#00F5D4"> // </tspan>QBox &#183; QBCore</text>
-
-  <!-- Decrypt bar -->
-  <text x="62" y="238" font-size="14" fill="#5A6B85">ACCESS</text>
-  <rect x="128" y="226" width="360" height="14" rx="7" fill="#0E1626" stroke="#1E2A40" stroke-width="1"/>
-  <rect x="130" y="228" width="10" height="10" rx="5" fill="url(#barfill)">
-    <animate attributeName="width" values="10;356;356" keyTimes="0;0.7;1" dur="3.2s" repeatCount="indefinite"/>
-  </rect>
-  <text x="500" y="238" font-size="14" fill="#00F5D4">GRANTED
-    <animate attributeName="opacity" values="0;0;1;1;0.4;1" keyTimes="0;0.65;0.7;0.85;0.9;1" dur="3.2s" repeatCount="indefinite"/>
-  </text>
-
-  <!-- Status chips -->
-  <g font-size="13">
-    <rect x="820" y="60" width="150" height="26" rx="13" fill="#0E1626" stroke="#00F5D4" stroke-width="1" opacity="0.9"/>
-    <circle cx="838" cy="73" r="4" fill="#00F5D4"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
-    <text x="850" y="77" fill="#B9C6DC">STATUS: ONLINE</text>
-
-    <rect x="820" y="96" width="150" height="26" rx="13" fill="#0E1626" stroke="#FF2A6D" stroke-width="1" opacity="0.9"/>
-    <circle cx="838" cy="109" r="4" fill="#FF2A6D"/>
-    <text x="850" y="113" fill="#B9C6DC">MODE: BUILDING</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="XyraLScripts: PS5 mod menus and FiveM scripts">
+<defs><style>@font-face{font-family:'Y';src:url(data:font/ttf;base64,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) format('truetype')}</style>
+<linearGradient id="neon"><stop stop-color="#00F5D4"><animate attributeName="stop-color" values="#00F5D4;#FF2A6D;#00F5D4" dur="8s" repeatCount="indefinite"/></stop><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#FF2A6D"><animate attributeName="stop-color" values="#FF2A6D;#00F5D4;#FF2A6D" dur="8s" repeatCount="indefinite"/></stop></linearGradient>
+<linearGradient id="word" x2="1" y2=".25"><stop stop-color="#FFFFFF"/><stop offset=".42" stop-color="#8FFBEB"/><stop offset=".7" stop-color="#A98BFF"/><stop offset="1" stop-color="#FF6FA3"/></linearGradient>
+<linearGradient id="fill"><stop stop-color="#00F5D4"/><stop offset="1" stop-color="#FF2A6D"/></linearGradient>
+<radialGradient id="a"><stop stop-color="#7C3AED" stop-opacity=".55"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+<radialGradient id="b"><stop stop-color="#00B4D8" stop-opacity=".4"/><stop offset="1" stop-color="#00B4D8" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="9"/></filter><clipPath id="c"><rect width="1200" height="340" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="340" fill="#05070D"/><ellipse cx="960" cy="180" rx="420" ry="260" fill="url(#a)"/><ellipse cx="180" cy="320" rx="460" ry="220" fill="url(#b)"/>
+<g fill="none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(20 148) rotate(17)" stroke="#00F5D4" opacity="0.39"><g><path d="M0 -6.1L5.794999999999999 4.27H-5.794999999999999Z"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="10.2s" repeatCount="indefinite"/></g></g><g transform="translate(687 317) rotate(-3)" stroke="#FF2A6D" opacity="0.34"><g><circle r="9.152000000000001"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="12.0s" repeatCount="indefinite"/></g></g><g transform="translate(1077 34) rotate(-6)" stroke="#5B8CFF" opacity="0.39"><g><path d="M-14.549999999999999 -14.549999999999999L14.549999999999999 14.549999999999999M14.549999999999999 -14.549999999999999L-14.549999999999999 14.549999999999999"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="10.9s" repeatCount="indefinite"/></g></g><g transform="translate(752 270) rotate(-0)" stroke="#C77DFF" opacity="0.19"><g><rect x="-10.240000000000002" y="-10.240000000000002" width="20.480000000000004" height="20.480000000000004"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="7.9s" repeatCount="indefinite"/></g></g><g transform="translate(609 262) rotate(2)" stroke="#00F5D4" opacity="0.25"><g><path d="M0 -17.5L16.625 12.25H-16.625Z"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="9.0s" repeatCount="indefinite"/></g></g><g transform="translate(810 42) rotate(24)" stroke="#FF2A6D" opacity="0.39"><g><circle r="11.968"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="11.0s" repeatCount="indefinite"/></g></g><g transform="translate(537 236) rotate(-23)" stroke="#5B8CFF" opacity="0.17"><g><path d="M-14.625 -14.625L14.625 14.625M14.625 -14.625L-14.625 14.625"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="10.3s" repeatCount="indefinite"/></g></g><g transform="translate(1177 87) rotate(-7)" stroke="#C77DFF" opacity="0.39"><g><rect x="-10" y="-10" width="20" height="20"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="13.0s" repeatCount="indefinite"/></g></g><g transform="translate(157 291) rotate(-21)" stroke="#00F5D4" opacity="0.37"><g><path d="M0 -11.9L11.305 8.33H-11.305Z"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="13.3s" repeatCount="indefinite"/></g></g><g transform="translate(828 191) rotate(2)" stroke="#FF2A6D" opacity="0.39"><g><circle r="7.656"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="7.4s" repeatCount="indefinite"/></g></g><g transform="translate(1047 266) rotate(-11)" stroke="#5B8CFF" opacity="0.23"><g><path d="M-9.675 -9.675L9.675 9.675M9.675 -9.675L-9.675 9.675"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="11.7s" repeatCount="indefinite"/></g></g><g transform="translate(767 282) rotate(1)" stroke="#C77DFF" opacity="0.21"><g><rect x="-7.120000000000001" y="-7.120000000000001" width="14.240000000000002" height="14.240000000000002"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="8.3s" repeatCount="indefinite"/></g></g><g transform="translate(1058 131) rotate(-17)" stroke="#00F5D4" opacity="0.39"><g><path d="M0 -12.5L11.875 8.75H-11.875Z"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="9.3s" repeatCount="indefinite"/></g></g><g transform="translate(1127 268) rotate(3)" stroke="#FF2A6D" opacity="0.22"><g><circle r="15.048000000000002"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="13.7s" repeatCount="indefinite"/></g></g><g transform="translate(149 129) rotate(13)" stroke="#5B8CFF" opacity="0.20"><g><path d="M-5.25 -5.25L5.25 5.25M5.25 -5.25L-5.25 5.25"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="13.6s" repeatCount="indefinite"/></g></g><g transform="translate(1174 310) rotate(24)" stroke="#C77DFF" opacity="0.22"><g><rect x="-10.240000000000002" y="-10.240000000000002" width="20.480000000000004" height="20.480000000000004"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="9.5s" repeatCount="indefinite"/></g></g><g transform="translate(1159 164) rotate(6)" stroke="#00F5D4" opacity="0.33"><g><path d="M0 -9.4L8.93 6.58H-8.93Z"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="8.1s" repeatCount="indefinite"/></g></g><g transform="translate(535 243) rotate(12)" stroke="#FF2A6D" opacity="0.31"><g><circle r="13.904"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="8.5s" repeatCount="indefinite"/></g></g><g transform="translate(510 118) rotate(-23)" stroke="#5B8CFF" opacity="0.36"><g><path d="M-4.875 -4.875L4.875 4.875M4.875 -4.875L-4.875 4.875"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="7.8s" repeatCount="indefinite"/></g></g><g transform="translate(687 27) rotate(-14)" stroke="#C77DFF" opacity="0.21"><g><rect x="-14.32" y="-14.32" width="28.64" height="28.64"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="10.4s" repeatCount="indefinite"/></g></g><g transform="translate(260 280) rotate(23)" stroke="#00F5D4" opacity="0.15"><g><path d="M0 -17.6L16.72 12.32H-16.72Z"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="12.3s" repeatCount="indefinite"/></g></g><g transform="translate(968 250) rotate(-18)" stroke="#FF2A6D" opacity="0.31"><g><circle r="11"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="11.2s" repeatCount="indefinite"/></g></g><g transform="translate(1066 241) rotate(13)" stroke="#5B8CFF" opacity="0.28"><g><path d="M-14.25 -14.25L14.25 14.25M14.25 -14.25L-14.25 14.25"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="13.7s" repeatCount="indefinite"/></g></g><g transform="translate(1085 312) rotate(13)" stroke="#C77DFF" opacity="0.27"><g><rect x="-14.4" y="-14.4" width="28.8" height="28.8"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="7.3s" repeatCount="indefinite"/></g></g><g transform="translate(955 163) rotate(-13)" stroke="#00F5D4" opacity="0.27"><g><path d="M0 -6.1L5.794999999999999 4.27H-5.794999999999999Z"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="12.6s" repeatCount="indefinite"/></g></g><g transform="translate(666 185) rotate(-9)" stroke="#FF2A6D" opacity="0.35"><g><circle r="17.16"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="13.4s" repeatCount="indefinite"/></g></g><g transform="translate(149 93) rotate(4)" stroke="#5B8CFF" opacity="0.20"><g><path d="M-5.25 -5.25L5.25 5.25M5.25 -5.25L-5.25 5.25"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="10.6s" repeatCount="indefinite"/></g></g><g transform="translate(229 23) rotate(-22)" stroke="#C77DFF" opacity="0.19"><g><rect x="-6.800000000000001" y="-6.800000000000001" width="13.600000000000001" height="13.600000000000001"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="13.4s" repeatCount="indefinite"/></g></g><g transform="translate(261 80) rotate(12)" stroke="#00F5D4" opacity="0.31"><g><path d="M0 -16.7L15.864999999999998 11.69H-15.864999999999998Z"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="10.7s" repeatCount="indefinite"/></g></g><g transform="translate(1057 202) rotate(-15)" stroke="#FF2A6D" opacity="0.28"><g><circle r="7.48"/><animateTransform attributeName="transform" type="translate" values="0 8;0 -14;0 8" dur="11.5s" repeatCount="indefinite"/></g></g></g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace"><text x="60" y="48" font-size="16" fill="#6C7C96">xyral@pc:~$ <tspan fill="#00F5D4">inject</tspan> menu.elf --to ps5 --port 9021</text></g>
+<g font-family="Y" font-size="142" transform="rotate(-3 300 170)"><text x="52" y="182" fill="#7C3AED" stroke="#7C3AED" stroke-width="14" opacity=".7" filter="url(#blur)">XyraLScripts</text><text x="52" y="187" fill="#160B33" stroke="#160B33" stroke-width="12" stroke-linejoin="round">XyraLScripts</text><text x="52" y="180" fill="url(#word)">XyraLScripts</text></g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace"><text x="62" y="248" font-size="19" fill="#D5DEEE">PS5 mod menus<tspan fill="#FF2A6D"> // </tspan>homebrew<tspan fill="#00F5D4"> // </tspan>FiveM scripts</text>
+<text x="62" y="291" font-size="14" fill="#6C7C96">PAYLOAD</text><rect x="136" y="279" width="330" height="14" rx="7" fill="#0E1626" stroke="#1E2A40"/><rect x="138" y="281" width="326" height="10" rx="5" fill="url(#fill)"><animate attributeName="width" values="10;326;326" keyTimes="0;.65;1" dur="4s" repeatCount="indefinite"/></rect><text x="480" y="291" font-size="14" fill="#00F5D4">INJECTED<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.62;.68;1" dur="4s" repeatCount="indefinite"/></text></g>
+<g transform="translate(958 176)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M-92 -72C-120 -78 -146 -66 -156 -38C-172 8 -182 62 -172 88C-164 108 -138 104 -124 84L-92 40H92L124 84C138 104 164 108 172 88C182 62 172 8 156 -38C146 -66 120 -78 92 -72Z" fill="#0A0F1C" stroke="url(#neon)" stroke-width="3" filter="url(#glow)"/>
+ <path d="M-58 -72H58L50 -14Q49 -8 42 -8H-42Q-49 -8 -50 -14Z" fill="#0E1626" stroke="#5B8CFF" stroke-width="1.8"/>
+ <path d="M-62 -66L-54 -12M62 -66L54 -12" stroke="#00F5D4" stroke-width="3.4" filter="url(#glow)"><animate attributeName="stroke" values="#00F5D4;#C77DFF;#FF2A6D;#00F5D4" dur="6s" repeatCount="indefinite"/></path>
+ <g stroke="#9AA7BD" stroke-width="2" fill="#0E1626"><path d="M-117 -50h14v14h14v14h-14v14h-14v-14h-14v-14h14z"/><circle cx="-52" cy="18" r="21"/><circle cx="52" cy="18" r="21"/><circle cx="-52" cy="18" r="13"/><circle cx="52" cy="18" r="13"/></g>
+ <g fill="none"><g transform="translate(110 -56)"><circle r="15" fill="#0B1120" stroke="#00F5D4" stroke-width="1.6"/><g stroke="#00F5D4" stroke-width="2.6"><path d="M0 -6.5L6.175 4.55H-6.175Z"/></g><circle r="15" fill="#00F5D4" stroke="none" opacity="0"><animate attributeName="opacity" values="0;.55;0;0" keyTimes="0;.08;.2;1" begin="0s" dur="2.4s" repeatCount="indefinite"/></circle></g><g transform="translate(137 -29)"><circle r="15" fill="#0B1120" stroke="#FF2A6D" stroke-width="1.6"/><g stroke="#FF2A6D" stroke-width="2.6"><circle r="5.72"/></g><circle r="15" fill="#FF2A6D" stroke="none" opacity="0"><animate attributeName="opacity" values="0;.55;0;0" keyTimes="0;.08;.2;1" begin="0.6s" dur="2.4s" repeatCount="indefinite"/></circle></g><g transform="translate(110 -2)"><circle r="15" fill="#0B1120" stroke="#5B8CFF" stroke-width="1.6"/><g stroke="#5B8CFF" stroke-width="2.6"><path d="M-4.875 -4.875L4.875 4.875M4.875 -4.875L-4.875 4.875"/></g><circle r="15" fill="#5B8CFF" stroke="none" opacity="0"><animate attributeName="opacity" values="0;.55;0;0" keyTimes="0;.08;.2;1" begin="1.2s" dur="2.4s" repeatCount="indefinite"/></circle></g><g transform="translate(83 -29)"><circle r="15" fill="#0B1120" stroke="#C77DFF" stroke-width="1.6"/><g stroke="#C77DFF" stroke-width="2.6"><rect x="-5.2" y="-5.2" width="10.4" height="10.4"/></g><circle r="15" fill="#C77DFF" stroke="none" opacity="0"><animate attributeName="opacity" values="0;.55;0;0" keyTimes="0;.08;.2;1" begin="1.7999999999999998s" dur="2.4s" repeatCount="indefinite"/></circle></g></g>
+ <text y="-36" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#EAF2FF" stroke="none">XS</text></g></g><rect x="1.5" y="1.5" width="1197" height="337" rx="19" fill="none" stroke="url(#neon)" stroke-width="3"/></svg>
