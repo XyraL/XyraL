@@ -86,6 +86,26 @@ Built on OpenLeonidaMenu by **James St-Pierre**.
 </td>
 </tr>
 <tr>
+<td colspan="2"><a href="https://github.com/XyraL/XS-BO3-Zombies-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-bo3-zombies.jpg" width="100%" alt="Black Ops III Zombies mod menu for PS5" /></a></td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [`XS-BO3-Zombies-PS5`](https://github.com/XyraL/XS-BO3-Zombies-PS5) 🩸 `new`
+```diff
++ Apparition in Black Ops III on PS5, with a new look
++ weapons, forge, AC-130, round editor and extra options for many of the maps
++ one .elf file, sent from your PC at the main menu
+```
+Original menu by **CF4_99**.
+
+![GSC](https://img.shields.io/badge/-GSC-05070D?logo=playstation&logoColor=FF4B2B)
+![C](https://img.shields.io/badge/-C-05070D?logo=c&logoColor=00F5D4)
+![Release](https://img.shields.io/github/v/release/XyraL/XS-BO3-Zombies-PS5?include_prereleases&label=release&labelColor=05070D&color=FF4B2B)
+
+</td>
+</tr>
+<tr>
 <td width="50%"><a href="https://github.com/XyraL/XS-BO2-Zombies-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-bo2-zombies.jpg" width="100%" alt="Black Ops II Zombies mod menu for PS5" /></a></td>
 <td width="50%"><a href="https://github.com/XyraL/XS-BO2-Multiplayer-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-bo2-multiplayer.jpg" width="100%" alt="Black Ops II Multiplayer mod menu for PS5" /></a></td>
 </tr>
@@ -149,7 +169,7 @@ Original menu by **JiggyMods**.
 </tr>
 </table>
 
-<p align="center"><sub>Tested on firmware 14.40 with GTA 6 PPSA01547 v01.003.001 and BO2 PPSA34502 v01.010.000. For your own jailbroken console, offline only.<br>Unofficial fan projects. Grand Theft Auto artwork and logos belong to Rockstar Games, Black Ops II artwork and logos to Activision.</sub></p>
+<p align="center"><sub>Tested on firmware 14.40 with GTA 6 PPSA01547 v01.003.001, BO3 CUSA02290 v01.00 and BO2 PPSA34502 v01.010.000. For your own jailbroken console, offline only.<br>Unofficial fan projects. Grand Theft Auto artwork and logos belong to Rockstar Games, Black Ops artwork and logos to Activision.</sub></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/divider.svg" width="80%" /></p>
 
