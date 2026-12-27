@@ -3,7 +3,7 @@
       ╚══════════════════════════════════════════════════════════════╝ -->
 
 <p align="center">
-  <img alt="XyraLScripts: PS5 mod menus and FiveM scripts" src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/banner.svg" width="100%" />
+  <img alt="XyraLScripts: PS5 mod menus and FiveM scripts" src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/banner.svg?v=2" width="100%" />
 </p>
 
 <p align="center">
@@ -133,7 +133,7 @@ Original menu by **JiggyMods**.
 ## `0x03` &nbsp;&#9608;&#9608;&#9608;&nbsp; THE SITE &nbsp;<sub>`// xyralscripts.dev`</sub>
 
 <p align="center">
-  <a href="https://xyralscripts.dev"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/site-card.png" width="88%" alt="xyralscripts.dev — free FiveM scripts for Qbox and QBCore" /></a>
+  <a href="https://xyralscripts.dev"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/site-card.png?v=2" width="88%" alt="xyralscripts.dev — free FiveM scripts for Qbox and QBCore" /></a>
 </p>
 
 <p align="center">
