@@ -76,10 +76,11 @@ building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 ### [`XS-GTA6-PS5`](https://github.com/XyraL/XS-GTA6-PS5) 🌴
 ```diff
 + GTA 6 story mode menu with its own look
-+ vehicles, weapons, world, one-tap modes and Chaos Roulette
++ for V2 and V3 on firmware 14.40 to 14.42, PKG and retail copies
++ race maker, photo mode, Chaos Roulette, vehicles, weapons, world
 + one .elf file, sent from your PC
 ```
-Built on OpenLeonidaMenu by **James St-Pierre**.
+Built on OpenLeonidaMenu by **James St-Pierre**. New in v0.3: retail copies.
 
 ![C++](https://img.shields.io/badge/-C++-05070D?logo=cplusplus&logoColor=FF5FA8)
 ![Release](https://img.shields.io/github/v/release/XyraL/XS-GTA6-PS5?include_prereleases&label=release&labelColor=05070D&color=FF5FA8)
@@ -170,7 +171,7 @@ Original menu by **JiggyMods**.
 </tr>
 </table>
 
-<p align="center"><sub>Tested on firmware 14.40 with GTA 6 PPSA01547 v01.003.001, BO3 CUSA02290 v01.00 and BO2 PPSA34502 v01.010.000. For your own jailbroken console, offline only.<br>Unofficial fan projects. Grand Theft Auto artwork and logos belong to Rockstar Games, Black Ops artwork and logos to Activision.</sub></p>
+<p align="center"><sub>Tested on firmware 14.40 with GTA 6 PPSA01547 v01.003.001 (and PPSA38500 v01.002.001 on 14.42 by zodyking), BO3 CUSA02290 v01.00 and BO2 PPSA34502 v01.010.000. For your own jailbroken console, offline only.<br>Unofficial fan projects. Grand Theft Auto artwork and logos belong to Rockstar Games, Black Ops artwork and logos to Activision.</sub></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/divider.svg" width="80%" /></p>
 
