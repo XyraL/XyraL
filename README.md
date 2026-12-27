@@ -44,6 +44,28 @@ building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 
 <table>
 <tr>
+<td><a href="https://github.com/XyraL/XS-Toolbox/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-toolbox.jpg" width="100%" alt="XyraL Toolbox, a Windows app for a jailbroken PS5" /></a></td>
+</tr>
+<tr>
+<td valign="top">
+
+### [`XS-Toolbox`](https://github.com/XyraL/XS-Toolbox) 🧰 `beta`
+```diff
++ one Windows app for your jailbroken PS5
++ sends payloads and my mod menus, and keeps them updated
++ files, save copies, live logs and home screen pictures
+```
+
+![C#](https://img.shields.io/badge/-C%23-05070D?logo=dotnet&logoColor=FF7F8A)
+![JavaScript](https://img.shields.io/badge/-JavaScript-05070D?logo=javascript&logoColor=FFD23F)
+![Release](https://img.shields.io/github/v/release/XyraL/XS-Toolbox?include_prereleases&label=release&labelColor=05070D&color=FF7F8A)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td colspan="2"><a href="https://github.com/XyraL/XS-GTA6-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-gta6-story.jpg" width="100%" alt="GTA 6 story mode mod menu for PS5" /></a></td>
 </tr>
 <tr>
@@ -112,14 +134,14 @@ Original menu by **JiggyMods**.
 <td align="center" width="33%">
 
 `> 2. connect`
-**open NetCat GUI**
-`your PS5's IP, port 9021`
+**open XyraL Toolbox**
+`or NetCat GUI, port 9021`
 
 </td>
 <td align="center" width="33%">
 
 `> 3. inject`
-**drop it in, inject payload**
+**drop it in and send**
 `then follow the repo's steps`
 
 </td>
