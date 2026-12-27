@@ -49,16 +49,17 @@ building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 <tr>
 <td valign="top">
 
-### [`XS-Toolbox`](https://github.com/XyraL/XS-Toolbox) 🧰 `beta`
+### [`XS-Toolbox`](https://github.com/XyraL/XS-Toolbox) 🧰 `v1.0`
 ```diff
 + one Windows app for your jailbroken PS5
-+ sends payloads and my mod menus, and keeps them updated
-+ files, save copies, live logs and home screen pictures
++ payload manager: versions, updates and what starts after the jailbreak
++ my mod menus, checked against your firmware and game first
++ files, saves, games, captures and fan control
 ```
 
 ![C#](https://img.shields.io/badge/-C%23-05070D?logo=dotnet&logoColor=FF7F8A)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-05070D?logo=javascript&logoColor=FFD23F)
-![Release](https://img.shields.io/github/v/release/XyraL/XS-Toolbox?include_prereleases&label=release&labelColor=05070D&color=FF7F8A)
+![Release](https://img.shields.io/github/v/release/XyraL/XS-Toolbox?label=release&labelColor=05070D&color=FF7F8A)
 
 </td>
 </tr>
