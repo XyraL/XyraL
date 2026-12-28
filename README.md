@@ -49,7 +49,7 @@ building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 <tr>
 <td valign="top">
 
-### [`XS-Toolbox`](https://github.com/XyraL/XS-Toolbox) 🧰 `v1.2`
+### [`XS-Toolbox`](https://github.com/XyraL/XS-Toolbox) 🧰 `v1.3`
 ```diff
 + one Windows app for your jailbroken PS5
 + payload manager: versions, updates and what starts after the jailbreak
