@@ -69,22 +69,23 @@ building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 
 <table>
 <tr>
-<td colspan="2"><a href="https://github.com/XyraL/XS-GTA6-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-gta6-story.jpg" width="100%" alt="GTA 6 story mode mod menu for PS5" /></a></td>
+<td colspan="2"><a href="https://github.com/XyraL/XS-GTA6-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-gta6-vexx.jpg" width="100%" alt="Vexx, a GTA 6 mod menu for PS5" /></a></td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### [`XS-GTA6-PS5`](https://github.com/XyraL/XS-GTA6-PS5) 🌴
+### [`Vexx GTA 6 Mod Menu`](https://github.com/XyraL/XS-GTA6-PS5) 💎 `v0.4`
 ```diff
-+ GTA 6 story mode menu with its own look
++ GTA 6 mod menu for PS5: ten 3D themes, and make your own look
++ mods only Vexx has: Speed Bomb, Repo Man, Heat Check, Midas Touch
 + for V2 and V3 on firmware 14.40 to 14.42, PKG and retail copies
 + race maker, photo mode, Chaos Roulette, vehicles, weapons, world
 + one .elf file, sent from your PC
 ```
-Built on OpenLeonidaMenu by **James St-Pierre**. New in v0.3: retail copies.
+Built on OpenLeonidaMenu by **James St-Pierre**.
 
-![C++](https://img.shields.io/badge/-C++-05070D?logo=cplusplus&logoColor=FF5FA8)
-![Release](https://img.shields.io/github/v/release/XyraL/XS-GTA6-PS5?include_prereleases&label=release&labelColor=05070D&color=FF5FA8)
+![C++](https://img.shields.io/badge/-C++-05070D?logo=cplusplus&logoColor=E8A92A)
+![Release](https://img.shields.io/github/v/release/XyraL/XS-GTA6-PS5?include_prereleases&label=release&labelColor=05070D&color=E8A92A)
 
 </td>
 </tr>
