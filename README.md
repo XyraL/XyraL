@@ -74,7 +74,7 @@ building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 <tr>
 <td colspan="2" valign="top">
 
-### [`Vexx GTA 6 Mod Menu`](https://github.com/XyraL/XS-GTA6-PS5) 💎 `v1.0`
+### [`Vexx GTA 6 Mod Menu`](https://github.com/XyraL/XS-GTA6-PS5) 💎 `v1.0.1`
 ```diff
 + GTA 6 mod menu for PS5: 17 new mods and support for Lua scripts
 + tornadoes, earthquakes, a hurricane, rewind, stop time and portals
