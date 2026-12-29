@@ -74,12 +74,12 @@ building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 <tr>
 <td colspan="2" valign="top">
 
-### [`Vexx GTA 6 Mod Menu`](https://github.com/XyraL/XS-GTA6-PS5) 💎 `v0.4`
+### [`Vexx GTA 6 Mod Menu`](https://github.com/XyraL/XS-GTA6-PS5) 💎 `v1.0`
 ```diff
-+ GTA 6 mod menu for PS5: ten 3D themes, and make your own look
-+ mods only Vexx has: Speed Bomb, Repo Man, Heat Check, Midas Touch
++ GTA 6 mod menu for PS5: 17 new mods and support for Lua scripts
++ tornadoes, earthquakes, a hurricane, rewind, stop time and portals
++ a bodycam, an attack drone, Purge night and animals to ride
 + for V2 and V3 on firmware 14.40 to 14.42, PKG and retail copies
-+ race maker, photo mode, Chaos Roulette, vehicles, weapons, world
 + one .elf file, sent from your PC
 ```
 Built on OpenLeonidaMenu by **James St-Pierre**.
