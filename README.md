@@ -74,11 +74,11 @@ building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 <tr>
 <td colspan="2" valign="top">
 
-### [`Vexx GTA 6 Mod Menu`](https://github.com/XyraL/XS-GTA6-PS5) 💎 `v1.0.1`
+### [`Vexx GTA 6 Mod Menu`](https://github.com/XyraL/XS-GTA6-PS5) 💎 `v1.1`
 ```diff
-+ GTA 6 mod menu for PS5: 17 new mods and support for Lua scripts
-+ tornadoes, earthquakes, a hurricane, rewind, stop time and portals
-+ a bodycam, an attack drone, Purge night and animals to ride
++ GTA 6 mod menu for PS5: 60 FPS, giant and tiny people and cars
++ Lua scripts, XML files, and .asi and .dll mods from the PC version
++ natural disasters, rewind, stop time, a bodycam and an attack drone
 + for V2 and V3 on firmware 14.40 to 14.42, PKG and retail copies
 + one .elf file, sent from your PC
 ```
