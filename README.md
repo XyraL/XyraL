@@ -30,11 +30,7 @@ studying  = "Cybersecurity  (Network+ / Security+)"
 building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 ```
 
-> I started out in FiveM, building police, gang and job systems for roleplay servers.
-> Now I'm bringing the same work to the **PS5 jailbreak scene**: taking older mods and menus
-> and getting them running on current PS5 firmware and game versions.
->
-> Everything is free and released as **XyraLScripts**.
+> PS5 mod menus and FiveM scripts. All free.
 
 <p align="center"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/divider.svg" width="80%" /></p>
 
@@ -51,13 +47,9 @@ building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 
 ### [`XS-Toolbox`](https://github.com/XyraL/XS-Toolbox) 🧰 `v1.4`
 ```diff
-+ one Windows app for your jailbroken PS5
-+ payload manager: versions, updates and what starts after the jailbreak
-+ my mod menus, checked against your firmware and game first
-+ remote play built in: your PS5 on your PC, nothing else to install
-+ themes for the whole PS5, seen on your PC first
-+ files, save slots, games, captures and fan control
-+ a page on the PS5 itself, add-ons and your game on Discord
++ Windows app for your jailbroken PS5
++ payloads, mod menus, remote play, themes
++ files, games, save slots, captures, fan control
 ```
 
 ![C#](https://img.shields.io/badge/-C%23-05070D?logo=dotnet&logoColor=FF7F8A)
@@ -77,11 +69,9 @@ building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 
 ### [`Vexx GTA 6 Mod Menu`](https://github.com/XyraL/XS-GTA6-PS5) 💎 `v1.1`
 ```diff
-+ GTA 6 mod menu for PS5: 60 FPS, giant and tiny people and cars
-+ Lua scripts, XML files, and .asi and .dll mods from the PC version
-+ natural disasters, rewind, stop time, a bodycam and an attack drone
-+ for V2 and V3 on firmware 14.40 to 14.42, PKG and retail copies
-+ one .elf file, sent from your PC
++ GTA 6 mod menu for PS5
++ 60 FPS, natural disasters, bodycam, Lua scripts, XML files, PC mods
++ V2 and V3, firmware 14.40 to 14.42, PKG and retail
 ```
 Built on OpenLeonidaMenu by **James St-Pierre**.
 
@@ -98,10 +88,9 @@ Built on OpenLeonidaMenu by **James St-Pierre**.
 
 ### [`KAGE Ghost of Yotei Mod Menu`](https://github.com/XyraL/XS-Yotei-PS5) 🍁 `new`
 ```diff
-+ Ghost of Yotei mod menu for PS5: god mode, flying, 70 powers
-+ weather, slow motion, all gear and dyes, and spawning
-+ for PPSA26344 on version 01.512.000
-+ one .elf file, sent from your PC
++ Ghost of Yotei mod menu for PS5
++ god mode, flying, 70 powers, weather, all gear, spawning
++ PPSA26344, version 01.512.000
 ```
 Built on onryo-menu by **cielonetta**, with work by **DarthPotato** and **Yharnam**.
 
@@ -118,9 +107,9 @@ Built on onryo-menu by **cielonetta**, with work by **DarthPotato** and **Yharna
 
 ### [`XS-BO3-Zombies-PS5`](https://github.com/XyraL/XS-BO3-Zombies-PS5) 🩸 `new`
 ```diff
-+ Apparition in Black Ops III on PS5, with a new look
-+ weapons, forge, AC-130, round editor and extra options for many of the maps
-+ one .elf file, sent from your PC at the main menu
++ Apparition for Black Ops III on PS5
++ weapons, forge, AC-130, round editor, map options
++ CUSA02290, version 01.00
 ```
 Original menu by **CF4_99**.
 
@@ -140,8 +129,7 @@ Original menu by **CF4_99**.
 ### [`XS-BO2-Zombies-PS5`](https://github.com/XyraL/XS-BO2-Zombies-PS5) 🧟
 ```diff
 + Hells Vengeance v2 on native PS5 BO2
-+ one .elf file, sent from your PC
-+ checks your game version first
++ PPSA34502, version 01.010.000
 ```
 Original menu by **AlexibuscusGaming**.
 
@@ -155,8 +143,7 @@ Original menu by **AlexibuscusGaming**.
 ### [`XS-BO2-Multiplayer-PS5`](https://github.com/XyraL/XS-BO2-Multiplayer-PS5) 🎯
 ```diff
 + Jiggy Menu v4.5 on native PS5 BO2
-+ one .elf file, sent from your PC
-+ options that harm others are removed
++ PPSA34502, version 01.010.000
 ```
 Original menu by **JiggyMods**.
 
@@ -194,7 +181,7 @@ Original menu by **JiggyMods**.
 </tr>
 </table>
 
-<p align="center"><sub>Tested on firmware 14.40 with GTA 6 PPSA01547 v01.003.001 (and PPSA38500 v01.002.001 on 14.42 by zodyking), BO3 CUSA02290 v01.00 and BO2 PPSA34502 v01.010.000. For your own jailbroken console, offline only.<br>Unofficial fan projects. Grand Theft Auto artwork and logos belong to Rockstar Games, Black Ops artwork and logos to Activision.</sub></p>
+<p align="center"><sub>For your own jailbroken console, offline only. Not affiliated with Rockstar Games, Activision or Sony.</sub></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/divider.svg" width="80%" /></p>
 
@@ -505,7 +492,3 @@ XS-Drugs:      [ ▓▓▓▓░░░░░░ ]  standalone weed empire · sup
 </td>
 </tr>
 </table>
-
-<p align="center">
-  <sub>&#9608; connection secured &#9608; &nbsp; last reboot: whenever the coffee allows it &nbsp; &#9608;</sub>
-</p>
