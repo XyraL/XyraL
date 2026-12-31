@@ -91,6 +91,26 @@ Built on OpenLeonidaMenu by **James St-Pierre**.
 </td>
 </tr>
 <tr>
+<td colspan="2"><a href="https://github.com/XyraL/XS-Yotei-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-yotei-kage.jpg" width="100%" alt="KAGE, a Ghost of Yotei mod menu for PS5" /></a></td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [`KAGE Ghost of Yotei Mod Menu`](https://github.com/XyraL/XS-Yotei-PS5) 🍁 `new`
+```diff
++ Ghost of Yotei mod menu for PS5: god mode, flying, 70 powers
++ weather, slow motion, all gear and dyes, and spawning
++ for PPSA26344 on version 01.512.000
++ one .elf file, sent from your PC
+```
+Built on onryo-menu by **cielonetta**, with work by **DarthPotato** and **Yharnam**.
+
+![C](https://img.shields.io/badge/-C-05070D?logo=c&logoColor=E8A92A)
+![Release](https://img.shields.io/github/v/release/XyraL/XS-Yotei-PS5?include_prereleases&label=release&labelColor=05070D&color=E8A92A)
+
+</td>
+</tr>
+<tr>
 <td colspan="2"><a href="https://github.com/XyraL/XS-BO3-Zombies-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-bo3-zombies.jpg" width="100%" alt="Black Ops III Zombies mod menu for PS5" /></a></td>
 </tr>
 <tr>
