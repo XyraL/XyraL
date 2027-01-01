@@ -67,10 +67,10 @@ building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 <tr>
 <td colspan="2" valign="top">
 
-### [`Vexx GTA 6 Mod Menu`](https://github.com/XyraL/XS-GTA6-PS5) 💎 `v1.3`
+### [`Vexx GTA 6 Mod Menu`](https://github.com/XyraL/XS-GTA6-PS5) 💎 `v1.4`
 ```diff
 + GTA 6 mod menu for PS5
-+ multiplayer, film looks, your own cars, 60 FPS, natural disasters, Lua scripts
++ multiplayer with voice chat, film looks, your own cars, 60 FPS, natural disasters, Lua scripts
 + V2 and V3, firmware 14.40 to 14.42, PKG and retail
 ```
 Built on OpenLeonidaMenu by **James St-Pierre**.
@@ -86,9 +86,10 @@ Built on OpenLeonidaMenu by **James St-Pierre**.
 <tr>
 <td colspan="2" valign="top">
 
-### [`LINK GTA 6 Multiplayer`](https://github.com/XyraL/XS-LINK-PS5) 🔗 `v1.1`
+### [`LINK GTA 6 Multiplayer`](https://github.com/XyraL/XS-LINK-PS5) 🔗 `v1.2`
 ```diff
 + GTA 6 multiplayer for PS5, up to 32 players
++ voice chat, server settings, admins, your own server
 + at home or with friends anywhere, with or without a mod menu
 + V2 and V3, firmware 14.40 to 14.42, PKG and retail
 ```
