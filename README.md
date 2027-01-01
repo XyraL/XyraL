@@ -67,16 +67,36 @@ building  = "XyraLScripts: PS5 mod menus + free QBox / QBCore resources"
 <tr>
 <td colspan="2" valign="top">
 
-### [`Vexx GTA 6 Mod Menu`](https://github.com/XyraL/XS-GTA6-PS5) 💎 `v1.1`
+### [`Vexx GTA 6 Mod Menu`](https://github.com/XyraL/XS-GTA6-PS5) 💎 `v1.2`
 ```diff
 + GTA 6 mod menu for PS5
-+ 60 FPS, natural disasters, bodycam, Lua scripts, XML files, PC mods
++ multiplayer, film looks, your own cars, 60 FPS, natural disasters, Lua scripts
 + V2 and V3, firmware 14.40 to 14.42, PKG and retail
 ```
 Built on OpenLeonidaMenu by **James St-Pierre**.
 
 ![C++](https://img.shields.io/badge/-C++-05070D?logo=cplusplus&logoColor=E8A92A)
 ![Release](https://img.shields.io/github/v/release/XyraL/XS-GTA6-PS5?include_prereleases&label=release&labelColor=05070D&color=E8A92A)
+
+</td>
+</tr>
+<tr>
+<td colspan="2"><a href="https://github.com/XyraL/XS-LINK-PS5/releases"><img src="https://raw.githubusercontent.com/XyraL/XyraL/main/assets/ps5-gta6-link.jpg" width="100%" alt="LINK, GTA 6 multiplayer for PS5" /></a></td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [`LINK GTA 6 Multiplayer`](https://github.com/XyraL/XS-LINK-PS5) 🔗 `new`
+```diff
++ GTA 6 multiplayer for PS5, up to 32 players
++ your own network or your own server, with or without a mod menu
++ V2 and V3, firmware 14.40 to 14.42, PKG and retail
+```
+Built on OpenLeonidaMenu by **James St-Pierre**.
+
+![C](https://img.shields.io/badge/-C-05070D?logo=c&logoColor=7FD6FF)
+![C++](https://img.shields.io/badge/-C++-05070D?logo=cplusplus&logoColor=FF7FC0)
+![Release](https://img.shields.io/github/v/release/XyraL/XS-LINK-PS5?include_prereleases&label=release&labelColor=05070D&color=7FD6FF)
 
 </td>
 </tr>
