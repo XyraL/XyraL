@@ -150,7 +150,7 @@ Original menu by **CF4_99**.
 ### [`XS-BO2-Zombies-PS5`](https://github.com/XyraL/XS-BO2-Zombies-PS5) 🧟
 ```diff
 + Hells Vengeance v2 on native PS5 BO2
-+ PPSA34502, version 01.010.000
++ PPSA34502, versions 1.10 and 1.11
 ```
 Original menu by **AlexibuscusGaming**.
 
@@ -164,7 +164,7 @@ Original menu by **AlexibuscusGaming**.
 ### [`XS-BO2-Multiplayer-PS5`](https://github.com/XyraL/XS-BO2-Multiplayer-PS5) 🎯
 ```diff
 + Jiggy Menu v4.5 on native PS5 BO2
-+ PPSA34502, version 01.010.000
++ PPSA34502, versions 1.10 and 1.11
 ```
 Original menu by **JiggyMods**.
 
